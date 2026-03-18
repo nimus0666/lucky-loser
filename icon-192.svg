@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192">
+  <rect width="192" height="192" fill="#0a0a0a"/>
+  <rect x="16" y="16" width="160" height="160" rx="32" fill="#141414"/>
+  <text x="96" y="80" text-anchor="middle" font-family="'Bebas Neue', Georgia, serif" font-size="38" fill="#f0f0f0" letter-spacing="2">LUCKY</text>
+  <text x="96" y="124" text-anchor="middle" font-family="'Bebas Neue', Georgia, serif" font-size="38" fill="#e8ff47" letter-spacing="2">LOSER</text>
+  <text x="96" y="156" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#444">🎲</text>
+</svg>
